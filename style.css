@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    text-align: center;
+
+}
+
+@font-face {
+    src: url("CursedTimerUlil-Aznm.ttf");
+     font-family: "Cursed Timer ULiL";
+}
+
+
+.container {
+    background: #1B244A;
+    width: 600px;
+    margin: 200px auto 200px auto;
+    padding: 60px; 
+    box-shadow: 0 0 5px black;
+    border-radius: 5px;
+}
+
+.scorecard-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px;
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 35px;
+    color: #EEEEEE;
+}
+
+.score {
+    display: block;
+    font-family: "Cursed Timer ULiL";
+    font-weight: 400;
+    color: #F94F6D;
+    font-size: 90px;
+    background: #080001;
+    padding: 20px 50px 20px 50px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    
+}
+
+button {
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    background: #1B244A;
+    margin: 0 3px 20px 3px;
+    padding: 12px 10px;
+    font-family: "Cursed Timer ULiL";
+}   
+
+.reset-btn {
+    background: #F9FAFB;
+    color: #374151;
+}
+
+
+.newgame-btn {
+    background: red;
+    color: #F9FAFB;
+    border: 1px solid red;
+
+}
+

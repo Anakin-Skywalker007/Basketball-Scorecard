@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Scorecard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="scorecard-container">
+
+            <div class="home-team">
+                <h1>Home</h1>
+                <span class="home-score score" id="hometeam-score">0</span>
+                <button id="add1point-hometeam">+1</button>
+                <button id="add2point-hometeam">+2</button>
+                <button id="add3point-hometeam">+3</button>
+                <br>
+                <button class="reset-btn" id="reset-homescore">RESET</button>
+            </div>
+
+            <div class="guest-team">
+                <h1>Guest</h1>
+                <span class="guest-score score" id="guestteam-score">0</span>
+                <button id="add1point-guestteam">+1</button>
+                <button id="add2point-guestteam">+2</button>
+                <button id="add3point-guestteam">+3</button>
+                <br>
+                <button class="reset-btn" id="reset-guestscore">RESET</button>
+            </div>
+
+
+        </div>
+
+             <button id="newgame" class="newgame-btn">NEW GAME</button>
+   
+
+    </div>
+<script src="script.js"></script>
+
+</body>
+</html>
